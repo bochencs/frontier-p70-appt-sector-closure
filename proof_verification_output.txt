@@ -1,0 +1,5 @@
+Rectangle endpoints, wing factor and saturation: PASS
+Rank 2 positive Bernstein coefficients: (Quad(real=Fraction(167, 200), radical=Fraction(-33, 200)), Quad(real=Fraction(329, 400), radical=Fraction(-63, 400)), Quad(real=Fraction(523, 800), radical=Fraction(-9, 160)))
+Ranks 0,3,4 positive Bernstein coefficients: (Quad(real=Fraction(23, 32), radical=Fraction(-1, 32)), Quad(real=Fraction(69, 256), radical=Fraction(-3, 256)), Quad(real=Fraction(49, 128), radical=Fraction(9, 128)))
+Matched PT spectrum and sharp noise: PASS
+Plane-motion minor is a permutation matrix: PASS
